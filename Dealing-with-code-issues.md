@@ -10,11 +10,11 @@ Code issues in Psalm fall into three categories:
 
 The third category, `suppress`, is the one you will probably be most interested in, especially when introducing Psalm to a large codebase.
 
-### Suppressing issues
+## Suppressing issues
 
 There are two ways to suppress an issue – via the Psalm config or via a function docblock.
 
-#### Config suppression
+### Config suppression
 
 You can use the `<issueHandler>` tag in the config file to influence how issues are treated.
 
@@ -31,7 +31,7 @@ You can use the `<issueHandler>` tag in the config file to influence how issues 
 </issueHandler>
 ```
 
-#### Docblock suppression
+### Docblock suppression
 
 You can also use `@psalm-suppress IssueName` on a function's docblock to suppress Psalm issues e.g.
 
