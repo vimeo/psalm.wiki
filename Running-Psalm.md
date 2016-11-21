@@ -9,3 +9,20 @@ If you want to run on specific files, use
 ```bash
 ./vendor/bin/psalm file1.php [file2.php...]
 ```
+
+### Command-line options
+
+- `--help`<br />
+  Display the list of help options
+- `--debug`<br />
+  With this flag, Psalm will list the files it's scanning, and provide a summary of memory usage
+- `--config`<br />
+  Path to a configuration file, if not ./psalm.xml
+- `--monochrome`<br />
+  Disables colored output
+- `--show-info=[BOOLEAN]`<br />
+  Show non-error parser findings.
+- `--diff`<br />
+  Only check files that have changed (and their dependents) since the last successful run
+- `--self-check`<br />
+  Make Psalm check itself (useful when making updates to Psalm)
