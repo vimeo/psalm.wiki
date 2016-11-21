@@ -10,7 +10,7 @@ Psalm is a static analysis tool for finding errors in PHP applications, and runs
 
 While some tools (like [PHP Codesniffer](https://github.com/squizlabs/PHP_CodeSniffer) and [PHP Mess Detector](https://phpmd.org/)) are designed to make your code adhere to style guides and make code easier to maintain, Psalm is designed to find errors that may prevent your application from running properly.
 
-It can discover over 50 different types of issues that could break your application in both obvious and subtle ways. For example, here's what happens when we run Psalm on a small code snippet with a simple bug:
+It can discover over [50 different types of issues](https://github.com/vimeo/psalm/tree/master/src/Psalm/Issue) that could break your application in both obvious and subtle ways. For example, here's what happens when we run Psalm on a small code snippet with a simple bug:
 
 ```php
 // somefile.php
