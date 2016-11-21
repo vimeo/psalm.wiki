@@ -1,12 +1,12 @@
-<h1><img src="PsalmLogo.png" height="64" alt="logo" /></h1>
+<h1><img src="https://github.com/vimeo/psalm/blob/master/PsalmLogo.png" height="64" alt="logo" /></h1>
 
-- [Installation]
-- [Configuration]
-- [Running Psalm]
-- [Dealing with code issues]
-- [Typing in Psalm]
-- [Plugins]
-- [Checking non-PHP files]
+- [[Installation]]
+- [[Configuration]]
+- [[Running Psalm]]
+- [[Dealing with code issues]]
+- [[Typing in Psalm]]
+- [[Plugins]]
+- [[Checking non-PHP files]]
 
 Psalm is a static analysis tool for finding errors in PHP applications, and runs in PHP 5.4+ and PHP 7.0.
 
@@ -26,7 +26,7 @@ echo implode($a, ' ');
 ERROR: InvalidArgument - somefile.php:3 - Argument 1 of implode expects `string`, `array` provided
 ```
 
-### Why Psalm?
+## Why Psalm?
 
 There are two main inspirations for Psalm:
  - Etsy's [Phan](https://github.com/etsy/phan), which uses nikic's [`php-ast`](https://github.com/nikic/php-ast) extension to create an abstract syntax tree
@@ -48,3 +48,5 @@ $a = some_function();
 ```
 
 and Psalm will treat `$a` as a string.
+
+You may also find that Psalm can find more errors than Phan can, with fewer false positives. Your mileage may vary...
