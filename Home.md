@@ -1,5 +1,3 @@
-<h1><img src="https://github.com/vimeo/psalm/blob/master/PsalmLogo.png" height="64" alt="logo" /></h1>
-
 - [[Installation]]
 - [[Configuration]]
 - [[Running Psalm]]
