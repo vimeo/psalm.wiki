@@ -26,3 +26,5 @@ If you want to run on specific files, use
   Only check files that have changed (and their dependents) since the last successful run
 - `--self-check`<br />
   Make Psalm check itself (useful when making updates to Psalm)
+- `--output-format=json|console`<br />
+  Get regular text output, or get output formatted as JSON
