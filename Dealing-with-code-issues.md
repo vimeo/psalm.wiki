@@ -16,19 +16,19 @@ There are two ways to suppress an issue – via the Psalm config or via a functi
 
 ### Config suppression
 
-You can use the `<issueHandler>` tag in the config file to influence how issues are treated.
+You can use the `<issueHandlers>` tag in the config file to influence how issues are treated.
 
 ```xml
-<issueHandler>
+<issueHandlers>
   <MissingPropertyType errorLevel="suppress" />
 
   <InvalidReturnType>
-    <excludeFiles>
+    <errorLevel="suppress">
       <directory name="some_bad_directory" /> <!-- all InvalidReturnType issues in this directory are suppressed -->
       <file name="some_bad_file.php" />  <!-- all InvalidReturnType issues in this file are suppressed -->
-    </excludeFiles>
+    </errorLevel>
   </InvalidReturnType>
-</issueHandler>
+</issueHandlers>
 ```
 
 ### Docblock suppression
