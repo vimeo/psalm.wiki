@@ -23,7 +23,7 @@ You can use the `<issueHandlers>` tag in the config file to influence how issues
   <MissingPropertyType errorLevel="suppress" />
 
   <InvalidReturnType>
-    <errorLevel="suppress">
+    <errorLevel type="suppress">
       <directory name="some_bad_directory" /> <!-- all InvalidReturnType issues in this directory are suppressed -->
       <file name="some_bad_file.php" />  <!-- all InvalidReturnType issues in this file are suppressed -->
     </errorLevel>
