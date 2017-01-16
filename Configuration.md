@@ -22,7 +22,7 @@ and a more complete example (with recommended default values) can be found [here
 - `hideExternalErrors` (optional)<br />
   whether or not to show issues in files that are used by your project files, but which are not included in `<projectFiles>`. Defaults to `false`.
 - `cacheDirectory` (optional)<br />
-  the directory used to store Psalm's cache data
+  the directory used to store Psalm's cache data - if you specify one (and it does not already exist), its parent directory must already exist, otherwise Psalm will throw an error.
 - `usePropertyDefaultForType` (optional)<br />
   If a class property is missing a `/** @var **/` declaration and `usePropertyDefaultForType` is `true`, Psalm will use the type of the property's default, if the property has one, to validate future type assignments to that property. Defaults to `true`
 - `allowFileIncludes` (optional)<br />
