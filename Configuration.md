@@ -31,6 +31,8 @@ and a more complete example (with recommended default values) can be found [here
   enabling this will make Psalm very strict, such that it needs to be able to evaluate the type of every single statement, and emitting a bevy of `Mixed*` issues if the types cannot be determined. Defaults to `false`.
 - `strictBinaryOperands` (optional)<br />
   if true we force strict typing on numerical and string operations (see https://github.com/vimeo/psalm/issues/24)
+- `useAssertForType` (optional)<br />
+  Some like to use [`assert`](http://php.net/manual/en/function.assert.php) for type checks. If `true`, Psalm will process assertions inside `assert` calls. Defaults to `false`.
 
 ### Parameters
 
