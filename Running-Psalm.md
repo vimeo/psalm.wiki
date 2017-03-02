@@ -28,3 +28,7 @@ If you want to run on specific files, use
   Make Psalm check itself (useful when making updates to Psalm)
 - `--output-format=json|console`<br />
   Get regular text output, or get output formatted as JSON
+- `--find-dead-code`  
+  Look for dead code
+- `--find-references-to=[class|method]`  
+  Searches the codebase for references to the given fully-qualified class or method, where method is in the format `class::methodName`
