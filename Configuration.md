@@ -35,6 +35,8 @@ and a more complete example (with recommended default values) can be found [here
   whether or not to insert `void` `@return` docblocks when running Psalm with `--update-docblocks`. Defaults to `true`.
 - `useAssertForType`<br />
   Some like to use [`assert`](http://php.net/manual/en/function.assert.php) for type checks. If `true`, Psalm will process assertions inside `assert` calls. Defaults to `false`.
+- `rememberPropertyAssignmentsAfterCall`<br />
+  Setting this to `false` means that any function calls will cause Psalm to forget anything it knew about object properties within the scope of the function it's currently analysing. This duplicates functionality that Hack has. Defaults to `true`.
 
 ### Project settings
 
