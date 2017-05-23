@@ -1,13 +1,12 @@
 Psalm uses an XML config file. A barebones example looks like this:
 ```xml
 <?xml version="1.0"?>
-<psalm name="Barebones config" stopOnFirstError="false" useDocblockTypes="true">
+<psalm stopOnFirstError="false" useDocblockTypes="true">
     <projectFiles>
         <directory name="src" />
     </projectFiles>
 </psalm>
 ```
-and a more complete example (with recommended default values) can be found [here](https://github.com/vimeo/psalm/blob/master/examples/psalm.default.xml).
 
 ### Options
 
