@@ -32,5 +32,5 @@ If you want to run on specific files, use
   Look for dead code
 - `--find-references-to=[class|method]`  
   Searches the codebase for references to the given fully-qualified class or method, where method is in the format `class::methodName`
-- `--threads=[x]` 
+- `--threads=[x]`  
   Run Psalm's analysis in multiple threads (defaults to 1)
