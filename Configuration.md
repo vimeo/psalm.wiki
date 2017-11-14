@@ -15,7 +15,7 @@ Psalm uses an XML config file. A barebones example looks like this:
 - `useDocblockTypes`<br />
   whether or not to use types as defined in docblocks. Defaults to `true`.
 - `autoloader`<br />
-  if your script that registers a custom autoloader and/or universal constants/functions, register them here
+  if your application registers one or more custom autoloaders, and/or declares universal constants/functions, this autoloader script will be executed by Psalm before scanning starts. Psalm always registers composer's autoloader by default.
 - `throwExceptionOnError`<br />
   useful in testing, things makes Psalm throw a regular-old exception when it encounters an error. Defaults to `false`.
 - `hideExternalErrors`<br />
