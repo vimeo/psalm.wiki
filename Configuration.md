@@ -10,8 +10,6 @@ Psalm uses an XML config file. A barebones example looks like this:
 
 ### Options
 
-- `stopOnFirstError`<br />
-  whether or not to stop when the first error is encountered. Defaults to `true`.
 - `useDocblockTypes`<br />
   whether or not to use types as defined in docblocks. Defaults to `true`.
 - `autoloader`<br />
