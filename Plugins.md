@@ -11,8 +11,8 @@ return new SomePlugin;
 ```
 
 `Psalm\Plugin` offers two methods that you can override:
- - `checkStatement` - called after Psalm evaluates each statement
- - `checkExpression` - called after Psalm evaluates each expression
+ - `afterStatementsCheck` - called after Psalm evaluates each statement
+ - `afterExpressionCheck` - called after Psalm evaluates each expression
 
 An example plugin that checks class references in strings is provided [here](https://github.com/vimeo/psalm/blob/master/examples/StringChecker.php).
 
